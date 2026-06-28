@@ -1,7 +1,12 @@
-Project Overview
+# BSc (Hons) Computer Science Dissertation
 
-This project presents a skin lesion analysis pipeline based on the ISIC 2024 Challenge dataset. The main goal of the project is to prepare dermoscopic image data, curate the required metadata and image files, and run a deep learning implementation pipeline for skin lesion classification.
-A key novel aspect of this project is the deployment of Stochastic Diffusion Search (SDS) for hyperparameter optimisation within the implementation pipeline. Rather than relying only on conventional tuning strategies, the project explores SDS as a population-based search method to guide the optimisation of model hyperparameters. This forms a methodological contribution of the work and distinguishes the pipeline from standard skin lesion classification approaches.
+## Skin Lesion Classification Pipeline with SDS-Based Hyperparameter Optimisation
+
+This repository contains the source code, report, and supporting materials for my BSc (Hons) Computer Science dissertation.
+
+The project presents a skin lesion analysis pipeline based on the ISIC 2024 Challenge dataset. The main aim is to prepare dermoscopic image data, curate the required metadata and image files, and implement a deep learning pipeline for skin lesion classification.
+
+A key methodological contribution of this dissertation is the use of Stochastic Diffusion Search (SDS) for hyperparameter optimisation within the implementation pipeline. Rather than relying only on conventional tuning strategies, the project explores SDS as a population-based search method to guide model hyperparameter selection. This distinguishes the work from standard skin lesion classification pipelines and connects the project to nature-inspired optimisation methods.
 
 The workflow is divided into two main stages:
 
